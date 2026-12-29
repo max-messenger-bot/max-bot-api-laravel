@@ -1,6 +1,9 @@
+# Зависимости Composer
 /vendor/
-/.idea/
-/.qwen/
-/test/
 /composer.lock
-/notes.txt
+
+# Кеши инструментов разработки
+/dev/
+
+# Настройки IDE
+/.idea/

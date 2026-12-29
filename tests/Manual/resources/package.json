@@ -1,0 +1,15 @@
+{
+    "name": "max-bot-laravel-manual",
+    "private": true,
+    "scripts": {
+        "build": "esbuild \"js/pages/*.jsx\" app=@maxhub/max-ui/styles.css --bundle --minify --target=es2020 --format=esm --splitting --entry-names=[name] --chunk-names=shared --outdir=dist"
+    },
+    "dependencies": {
+        "@maxhub/max-ui": "*",
+        "react": "*",
+        "react-dom": "*"
+    },
+    "devDependencies": {
+        "esbuild": "*"
+    }
+}
